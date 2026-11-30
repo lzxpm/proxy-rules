@@ -13,6 +13,7 @@
         "qichiyu.com",
         "muse.ai",
         "acck.io",
+        "skylineprivacy.ai",
 
         // --- M-Team 前端 / API / 静态资源 ---
         // Cloudflare 站点，且对大陆 IP 做站点级跳转封禁（实测直接访问返回
